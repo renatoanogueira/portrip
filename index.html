@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portrip | Agência de Viagens — Viagens Personalizadas</title>
+  <meta name="description" content="A Portrip é a sua agência de viagens de confiança. Criamos experiências únicas e personalizadas para o seu próximo destino. Peça já a sua cotação via WhatsApp!" />
+  <meta property="og:title" content="Portrip | Agência de Viagens" />
+  <meta property="og:description" content="Viagens personalizadas com atendimento humano. Santorini, Europa, Caribe, Brasil e muito mais." />
+  <meta property="og:image" content="hero.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" id="nav-logo" class="nav-logo">
+        <img src="logo_portrip.png" alt="Portrip" class="nav-logo-img" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="#sobre" id="nav-sobre">Sobre nós</a></li>
+        <li><a href="#destinos" id="nav-destinos">Destinos</a></li>
+        <li><a href="#servicos" id="nav-servicos">Serviços</a></li>
+        <li><a href="#depoimentos" id="nav-depo">Depoimentos</a></li>
+      </ul>
+      <a href="https://wa.me/35190528997?text=Olá!%20Gostaria%20de%20receber%20uma%20cotação%20de%20viagem%20🌍" 
+         id="nav-cta" 
+         target="_blank" 
+         rel="noopener" 
+         class="btn btn-nav">
+        💬 Pedir Cotação
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#sobre" onclick="closeMobileMenu()">Sobre nós</a>
+      <a href="#destinos" onclick="closeMobileMenu()">Destinos</a>
+      <a href="#servicos" onclick="closeMobileMenu()">Serviços</a>
+      <a href="#depoimentos" onclick="closeMobileMenu()">Depoimentos</a>
+      <a href="https://wa.me/35190528997?text=Olá!%20Gostaria%20de%20receber%20uma%20cotação%20de%20viagem%20🌍" 
+         target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:1rem;text-align:center;">
+        💬 Pedir Cotação
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <img src="hero.png" alt="Destinos de sonho pelo mundo" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>✈</span> Agência de Viagens
+      </div>
+      <h1 class="hero-title">
+        O seu próximo destino<br/>
+        <em>começa aqui</em>
+      </h1>
+      <p class="hero-subtitle">
+        Criamos viagens personalizadas e inesquecíveis para si.<br />
+        Atendimento humano, preços justos e experiências únicas.
+      </p>
+      <div class="hero-actions">
+        <a href="https://wa.me/35190528997?text=Olá!%20Gostaria%20de%20receber%20uma%20cotação%20de%20viagem%20🌍" 
+           id="hero-cta-primary" 
+           target="_blank" rel="noopener" 
+           class="btn btn-primary btn-large">
+          💬 Pedir Cotação Grátis
+        </a>
+        <a href="#destinos" id="hero-cta-secondary" class="btn btn-ghost btn-large">
+          🌍 Ver Destinos
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Clientes felizes</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Destinos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5★</span>
+          <span class="stat-label">Avaliação média</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Explorar</span>
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===================== DESTAQUE SOCIAL ===================== -->
+  <section class="social-proof-bar">
+    <div class="container">
+      <div class="social-proof-items">
+        <div class="proof-item">
+          <span class="proof-icon">🌟</span>
+          <span>Atendimento Personalizado</span>
+        </div>
+        <div class="proof-dot"></div>
+        <div class="proof-item">
+          <span class="proof-icon">✈️</span>
+          <span>Passagens Aéreas</span>
+        </div>
+        <div class="proof-dot"></div>
+        <div class="proof-item">
+          <span class="proof-icon">🏨</span>
+          <span>Hotéis Selecionados</span>
+        </div>
+        <div class="proof-dot"></div>
+        <div class="proof-item">
+          <span class="proof-icon">🗺️</span>
+          <span>Roteiros Exclusivos</span>
+        </div>
+        <div class="proof-dot"></div>
+        <div class="proof-item">
+          <span class="proof-icon">💰</span>
+          <span>Melhores Preços</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-visual">
+          <div class="sobre-img-wrap">
+            <img src="santorini.png" alt="Santorini - destino de sonho" class="sobre-img" />
+            <div class="sobre-badge-float">
+              <span class="badge-icon">💼</span>
+              <div>
+                <strong>Portrip</strong>
+                <small>A sua agência de confiança</small>
+              </div>
+            </div>
+          </div>
+          <div class="sobre-accent-card">
+            <div class="accent-num">+500</div>
+            <div class="accent-label">viagens realizadas</div>
+          </div>
+        </div>
+        <div class="sobre-content">
+          <div class="section-label">Sobre a Portrip</div>
+          <h2 class="section-title">A viagem dos seus sonhos começa com um clique</h2>
+          <p class="sobre-text">
+            Na <strong>Portrip</strong>, acreditamos que viajar é muito mais do que chegar a um destino — é sobre as memórias que criamos, as culturas que descobrimos e as histórias que contamos.
+          </p>
+          <p class="sobre-text">
+            Somos uma agência de viagens focada em criar experiências completamente personalizadas, desde a escolha do destino até ao último detalhe do roteiro. Com a nossa equipa dedicada, o seu próximo destino está apenas a uma mensagem de distância.
+          </p>
+          <ul class="sobre-vantagens">
+            <li>
+              <span class="vantagem-icon">✓</span>
+              <span>Atendimento humanizado e exclusivo via WhatsApp</span>
+            </li>
+            <li>
+              <span class="vantagem-icon">✓</span>
+              <span>Roteiros 100% personalizados ao seu gosto</span>
+            </li>
+            <li>
+              <span class="vantagem-icon">✓</span>
+              <span>Pacotes com tudo incluído ou à medida</span>
+            </li>
+            <li>
+              <span class="vantagem-icon">✓</span>
+              <span>Suporte durante toda a sua viagem</span>
+            </li>
+          </ul>
+          <a href="https://wa.me/35190528997?text=Olá!%20Quero%20saber%20mais%20sobre%20a%20Portrip%20e%20planear%20a%20minha%20viagem%20🌍" 
+             id="sobre-cta" 
+             target="_blank" rel="noopener" 
+             class="btn btn-primary">
+            💬 Falar com a nossa equipa
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DESTINOS ===================== -->
+  <section id="destinos" class="destinos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Destinos em Destaque</div>
+        <h2 class="section-title">Para onde quer ir?</h2>
+        <p class="section-sub">Temos pacotes para os destinos mais sonhados do mundo. Não encontra o seu? <br/>Peça uma cotação personalizada!</p>
+      </div>
+
+      <div class="destinos-grid">
+
+        <div class="destino-card destino-card--featured">
+          <div class="destino-img-wrap">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80&auto=format&fit=crop" 
+                 alt="Santorini, Grécia" 
+                 class="destino-img" 
+                 loading="lazy" />
+            <div class="destino-overlay">
+              <a href="https://wa.me/35190528997?text=Olá!%20Tenho%20interesse%20em%20Santorini%2C%20pode%20fazer%20uma%20cotação?%20🇬🇷" 
+                 id="destino-santorini-cta"
+                 target="_blank" rel="noopener" 
+                 class="btn btn-white">
+                💬 Pedir Cotação
+              </a>
+            </div>
+          </div>
+          <div class="destino-info">
+            <div class="destino-tag">🇬🇷 Europa</div>
+            <h3 class="destino-name">Santorini, Grécia</h3>
+            <p class="destino-desc">Casas brancas, pôr-do-sol inesquecível e o azul infinito do Mediterrâneo.</p>
+          </div>
+        </div>
+
+        <div class="destino-card">
+          <div class="destino-img-wrap">
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&q=80&auto=format&fit=crop" 
+                 alt="Paris, França" 
+                 class="destino-img" 
+                 loading="lazy" />
+            <div class="destino-overlay">
+              <a href="https://wa.me/35190528997?text=Olá!%20Tenho%20interesse%20em%20Paris%2C%20pode%20fazer%20uma%20cotação?%20🇫🇷" 
+                 id="destino-paris-cta"
+                 target="_blank" rel="noopener" 
+                 class="btn btn-white">
+                💬 Cotação
+              </a>
+            </div>
+          </div>
+          <div class="destino-info">
+            <div class="destino-tag">🇫🇷 Europa</div>
+            <h3 class="destino-name">Paris, França</h3>
+            <p class="destino-desc">A cidade do amor e da luz, repleta de cultura, gastronomia e arte.</p>
+          </div>
+        </div>
+
+        <div class="destino-card">
+          <div class="destino-img-wrap">
+            <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=600&q=80&auto=format&fit=crop" 
+                 alt="Rio de Janeiro, Brasil" 
+                 class="destino-img" 
+                 loading="lazy" />
+            <div class="destino-overlay">
+              <a href="https://wa.me/35190528997?text=Olá!%20Tenho%20interesse%20no%20Brasil%2C%20pode%20fazer%20uma%20cotação?%20🇧🇷" 
+                 id="destino-brasil-cta"
+                 target="_blank" rel="noopener" 
+                 class="btn btn-white">
+                💬 Cotação
+              </a>
+            </div>
+          </div>
+          <div class="destino-info">
+            <div class="destino-tag">🇧🇷 América do Sul</div>
+            <h3 class="destino-name">Rio de Janeiro, Brasil</h3>
+            <p class="destino-desc">Praias paradisíacas, carnaval, Cristo Redentor e pão de açúcar.</p>
+          </div>
+        </div>
+
+        <div class="destino-card">
+          <div class="destino-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80&auto=format&fit=crop" 
+                 alt="Dubai, Emirados" 
+                 class="destino-img" 
+                 loading="lazy" />
+            <div class="destino-overlay">
+              <a href="https://wa.me/35190528997?text=Olá!%20Tenho%20interesse%20em%20Dubai%2C%20pode%20fazer%20uma%20cotação?%20🇦🇪" 
+                 id="destino-dubai-cta"
+                 target="_blank" rel="noopener" 
+                 class="btn btn-white">
+                💬 Cotação
+              </a>
+            </div>
+          </div>
+          <div class="destino-info">
+            <div class="destino-tag">🇦🇪 Médio Oriente</div>
+            <h3 class="destino-name">Dubai, Emirados</h3>
+            <p class="destino-desc">Luxo, arquitetura futurista, deserto e compras num só lugar.</p>
+          </div>
+        </div>
+
+        <div class="destino-card">
+          <div class="destino-img-wrap">
+            <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=600&q=80&auto=format&fit=crop" 
+                 alt="Bali, Indonésia" 
+                 class="destino-img" 
+                 loading="lazy" />
+            <div class="destino-overlay">
+              <a href="https://wa.me/35190528997?text=Olá!%20Tenho%20interesse%20em%20Bali%2C%20pode%20fazer%20uma%20cotação?%20🇮🇩" 
+                 id="destino-bali-cta"
+                 target="_blank" rel="noopener" 
+                 class="btn btn-white">
+                💬 Cotação
+              </a>
+            </div>
+          </div>
+          <div class="destino-info">
+            <div class="destino-tag">🇮🇩 Ásia</div>
+            <h3 class="destino-name">Bali, Indonésia</h3>
+            <p class="destino-desc">Templos ancestrais, arrozais em terraço e praias de tirar o fôlego.</p>
+          </div>
+        </div>
+
+        <div class="destino-card destino-card--custom">
+          <div class="destino-custom-content">
+            <div class="destino-custom-icon">🌎</div>
+            <h3>Tem outro destino em mente?</h3>
+            <p>Trabalhamos com destinos em todo o mundo. Diga-nos para onde quer ir e criamos o pacote perfeito para si!</p>
+            <a href="https://wa.me/35190528997?text=Olá!%20Tenho%20um%20destino%20em%20mente%20e%20gostaria%20de%20uma%20cotação%20personalizada%20🌎" 
+               id="destino-custom-cta"
+               target="_blank" rel="noopener" 
+               class="btn btn-primary">
+              💬 Falar Connosco
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMO FUNCIONA ===================== -->
+  <section class="como-funciona">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Processo</div>
+        <h2 class="section-title">Como funciona?</h2>
+        <p class="section-sub">Simples, rápido e totalmente personalizado. Em 4 passos a sua viagem está marcada.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <div class="step-icon">💬</div>
+          <h3>Contacta-nos</h3>
+          <p>Envie-nos uma mensagem via WhatsApp com o seu destino, datas e número de viajantes.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <div class="step-icon">📋</div>
+          <h3>Recebe a cotação</h3>
+          <p>A nossa equipa prepara uma cotação personalizada e detalhada sem qualquer compromisso.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-icon">✅</div>
+          <h3>Aprova e reserva</h3>
+          <p>Gosta da proposta? Confirmamos a reserva e tratamos de todos os detalhes por si.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <div class="step-icon">🧳</div>
+          <h3>Viaje tranquilo</h3>
+          <p>Faça as malas! Estamos disponíveis 24h durante a viagem para qualquer necessidade.</p>
+        </div>
+      </div>
+      <div class="steps-cta">
+        <a href="https://wa.me/35190528997?text=Olá!%20Gostaria%20de%20começar%20a%20planear%20a%20minha%20viagem%20🌍%20Pode%20ajudar-me?" 
+           id="steps-cta-btn"
+           target="_blank" rel="noopener" 
+           class="btn btn-primary btn-large">
+          💬 Começar a Planear a Minha Viagem
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section id="servicos" class="servicos">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <div class="section-label section-label--light">O que oferecemos</div>
+        <h2 class="section-title section-title--light">Os nossos serviços</h2>
+        <p class="section-sub section-sub--light">Cuidamos de tudo para que só precise de desfrutar.</p>
+      </div>
+      <div class="servicos-grid">
+        <div class="servico-card" id="servico-voos">
+          <div class="servico-icon-wrap">
+            <span class="servico-icon">✈️</span>
+          </div>
+          <h3>Voos</h3>
+          <p>Encontramos as melhores tarifas aéreas para o mundo inteiro, incluindo voos diretos e com escala.</p>
+        </div>
+        <div class="servico-card" id="servico-hoteis">
+          <div class="servico-icon-wrap">
+            <span class="servico-icon">🏨</span>
+          </div>
+          <h3>Hotéis</h3>
+          <p>Selecionamos os melhores hotéis adaptados ao seu estilo — económico, conforto ou luxo.</p>
+        </div>
+        <div class="servico-card" id="servico-pacotes">
+          <div class="servico-icon-wrap">
+            <span class="servico-icon">📦</span>
+          </div>
+          <h3>Pacotes All-Inclusive</h3>
+          <p>Pacotes completos com voo, hotel, transfers e atividades incluídas. Zero preocupações.</p>
+        </div>
+        <div class="servico-card" id="servico-roteiros">
+          <div class="servico-icon-wrap">
+            <span class="servico-icon">🗺️</span>
+          </div>
+          <h3>Roteiros Personalizados</h3>
+          <p>Criamos roteiros feitos à medida dos seus gostos, tempo e orçamento disponível.</p>
+        </div>
+        <div class="servico-card" id="servico-cruzeiros">
+          <div class="servico-icon-wrap">
+            <span class="servico-icon">🚢</span>
+          </div>
+          <h3>Cruzeiros</h3>
+          <p>Os melhores cruzeiros pelo Mediterrâneo, Caribe e todo o mundo com as principais companhias.</p>
+        </div>
+        <div class="servico-card" id="servico-seguros">
+          <div class="servico-icon-wrap">
+            <span class="servico-icon">🛡️</span>
+          </div>
+          <h3>Seguros de Viagem</h3>
+          <p>Viaje com total tranquilidade com os melhores seguros de viagem adaptados às suas necessidades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <section id="depoimentos" class="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Depoimentos</div>
+        <h2 class="section-title">O que dizem os nossos clientes</h2>
+        <p class="section-sub">Mais de 500 clientes satisfeitos que voltam sempre a escolher a Portrip.</p>
+      </div>
+      <div class="depo-grid">
+        <div class="depo-card" id="depo-1">
+          <div class="depo-stars">⭐⭐⭐⭐⭐</div>
+          <p class="depo-text">"A Portrip organizou a viagem da minha lua de mel em Santorini ao mais ínfimo detalhe. Tudo perfeito, do voo ao hotel romântico com vista para o vulcão. Recomendo a 100%!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">MR</div>
+            <div>
+              <strong>Mariana Rodrigues</strong>
+              <small>Lisboa — Santorini, Grécia</small>
+            </div>
+          </div>
+        </div>
+        <div class="depo-card" id="depo-2">
+          <div class="depo-stars">⭐⭐⭐⭐⭐</div>
+          <p class="depo-text">"Atendimento espetacular! Pedi cotação para Dubai e em menos de 24h já tinha tudo preparado. Preços muito competitivos e suporte fantástico durante a viagem. Obrigado Portrip!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">JS</div>
+            <div>
+              <strong>João Santos</strong>
+              <small>Porto — Dubai, Emirados</small>
+            </div>
+          </div>
+        </div>
+        <div class="depo-card" id="depo-3">
+          <div class="depo-stars">⭐⭐⭐⭐⭐</div>
+          <p class="depo-text">"Já fiz 3 viagens com a Portrip e não podia estar mais satisfeita. São extremamente atenciosos, dão atenção a todos os detalhes e o atendimento pelo WhatsApp é super cómodo!"</p>
+          <div class="depo-author">
+            <div class="depo-avatar">AC</div>
+            <div>
+              <strong>Ana Carvalho</strong>
+              <small>Braga — Bali, Indonésia</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA FINAL ===================== -->
+  <section class="cta-final">
+    <div class="cta-final-bg">
+      <img src="destinations.png" alt="Destinos do mundo" class="cta-bg-img" />
+      <div class="cta-final-overlay"></div>
+    </div>
+    <div class="container cta-final-content">
+      <div class="cta-badge">🌍 Oferta especial</div>
+      <h2 class="cta-title">Pronto para a viagem dos seus sonhos?</h2>
+      <p class="cta-subtitle">A cotação é gratuita e sem compromisso. Fale connosco agora via WhatsApp e a nossa equipa responde em menos de 1 hora!</p>
+      <div class="cta-features">
+        <span>✓ Cotação gratuita</span>
+        <span>✓ Sem compromisso</span>
+        <span>✓ Resposta em 1h</span>
+      </div>
+      <a href="https://wa.me/35190528997?text=Olá%20Portrip!%20Gostaria%20de%20receber%20uma%20cotação%20gratuita%20para%20a%20minha%20viagem%20🌍%20Pode%20ajudar-me?" 
+         id="final-cta-btn"
+         target="_blank" rel="noopener" 
+         class="btn btn-whatsapp btn-xl">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="wa-icon">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+        </svg>
+        Peça a sua Cotação Grátis no WhatsApp
+      </a>
+      <p class="cta-note">📱 +351 905 289 97 | Resposta garantida</p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="logo_portrip.png" alt="Portrip" class="footer-logo-img" />
+          </div>
+          <p class="footer-tagline">O seu próximo destino começa aqui. Criamos experiências únicas e personalizadas para si.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/agenciaportrip/" id="footer-instagram" target="_blank" rel="noopener" class="social-link" aria-label="Instagram Portrip">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/35190528997" id="footer-whatsapp" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp Portrip">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#destinos">Destinos</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Destinos</h4>
+          <ul>
+            <li><a href="#destinos">Santorini, Grécia</a></li>
+            <li><a href="#destinos">Paris, França</a></li>
+            <li><a href="#destinos">Dubai, Emirados</a></li>
+            <li><a href="#destinos">Bali, Indonésia</a></li>
+            <li><a href="#destinos">Rio de Janeiro, Brasil</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p>
+            <a href="https://wa.me/35190528997" target="_blank" rel="noopener" class="footer-wa-link">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;display:inline-block;vertical-align:middle;margin-right:6px;">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+              </svg>
+              +351 905 289 97
+            </a>
+          </p>
+          <p style="margin-top:.5rem;opacity:.7;font-size:.85rem;">Disponíveis todos os dias via WhatsApp.<br/>Resposta garantida em menos de 1h.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Portrip — Agência de Viagens. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ por <a href="https://89creative.online/" target="_blank" rel="noopener" style="color: var(--white); text-decoration: underline;">89Creative</a> para levar o mundo até si.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOATING BUTTON ===================== -->
+  <a href="https://wa.me/35190528997?text=Olá%20Portrip!%20Gostaria%20de%20receber%20uma%20cotação%20de%20viagem%20🌍" 
+     id="whatsapp-float"
+     target="_blank" rel="noopener" 
+     class="whatsapp-float"
+     aria-label="Contactar via WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+    <div class="float-pulse"></div>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
